@@ -43,4 +43,4 @@ targets::tar_read(focal_data)  # inspect any intermediate target
 - **Uncertainty everywhere.** Posterior draws drive Figs 4/5 CIs; AmP parameter SEs propagate into DEB simulation CIs.
 - **Single cross-species model.** Three focal species (Chinook, Steelhead, Green sturgeon) in one fit. Supporting-species expansion (Coho, Atlantic, Sockeye, white/lake sturgeon) is a sensitivity check after the first focal-only fit.
 
-See `../REVISION_PLAN.md` for the comment-by-comment cross-reference of Reviewer 1's comments to action items.
+
