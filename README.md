@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/31442631/README.md)
 # FHAST metabolism paper — revision pipeline
 
-Reproducible pipeline for the revised manuscript, replacing the ad-hoc .Rmd scripts in `MR paper scripts FHAST/`.
+Reproducible pipeline for the estimation of metabolic parameters for green sturgeon, Chinook salmon, and steelhead.
 
 ## Layout
 
